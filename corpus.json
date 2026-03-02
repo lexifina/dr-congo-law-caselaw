@@ -1,0 +1,12 @@
+{
+  "path": "dr-congo/national/caselaw",
+  "name": "DR Congo: case law",
+  "language": "fr",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "cd/national/caselaw",
+  "coverage": "2,194 decisions of the courts of DR Congo and of the CCJA on appeals from them, one file and one commit each, dated the day of decision",
+  "licence": "ODbL-1.0 (contains information from Juricaf, AHJUCAF)",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
