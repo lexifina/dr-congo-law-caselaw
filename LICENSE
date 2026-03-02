@@ -1,0 +1,12 @@
+This repository is a database made available under the Open Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/ . Any rights in the individual contents are licensed under the Database Contents License where Lexifina holds them; Lexifina's own arrangement (layout, file headers, commit records, indexes and tools) is otherwise dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/ .
+
+Court decisions are official judicial texts. Official acts of public authorities, including judicial decisions, are excluded from copyright protection in the Democratic Republic of the Congo (Ordonnance-loi n° 86-033 du 5 avril 1986, article 9).
+
+Sources and their terms:
+
+- Juricaf (https://juricaf.org), the database of the AHJUCAF (Association des Hautes Juridictions de Cassation des pays ayant en partage l'usage du Français): "Les données de JURICAF sont en accès libre. Sauf pour les décisions des juridictions françaises, ces données sont protégées par le Code de la propriété intellectuelle et diffusées sous la licence ODbL 1.0" (https://juricaf.org/static/mentionslegales). Decisions taken from Juricaf (national courts and CCJA) are reused under ODbL 1.0 with attribution to Juricaf / AHJUCAF; this repository, as a database derived from it, is shared under the same licence.
+- OHADA CCJA Court Decisions Corpus, Maathis-com (https://huggingface.co/datasets/Maathis-com/ohada-ccja-corpus), licensed CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Attribution: Maathis-com. Changes: decision text only; summaries, headnotes and commentary removed; one file per decision.
+- Journal officiel de la République démocratique du Congo (https://journalofficiel.cd): the text of judicial decisions shown free of charge in its public search (the PDF issues are sold). Official publication.
+- Leganet (https://www.leganet.be, ASBL PPDS): free transcriptions of Congolese decisions; no licence or terms requiring permission.
+
+Court decisions are reproduced unchanged, as public court records, with the source named in each file and commit (`Source:`), for free, non-commercial public access. Protected matters are left out (see README).
