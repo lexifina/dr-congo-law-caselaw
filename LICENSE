@@ -1,0 +1,10 @@
+Decision texts: official judicial texts of the OHADA Common Court of Justice and Arbitration and of courts of
+the Democratic Republic of the Congo.
+
+Source dataset: "OHADA CCJA Court Decisions Corpus", Maathis-com,
+https://huggingface.co/datasets/Maathis-com/ohada-ccja-corpus, licensed CC-BY-4.0
+(https://creativecommons.org/licenses/by/4.0/). Attribution: Maathis-com. Changes: decision text only; summaries,
+headnotes and commentary removed; split one file per decision.
+
+Lexifina's own contributions (file layout, commit metadata): CC0 1.0
+(https://creativecommons.org/publicdomain/zero/1.0/).
