@@ -10,6 +10,7 @@ décision ; trailers `Decided`, `Court`, `Source`, `Source-status`.
   des décisions de juridictions de la RD Congo ;
 - `tribunal-de-commerce-de-kinshasa/`, `cour-d-appel-de-lubumbashi/`, ... : décisions de juridictions congolaises en
   droit OHADA, quand le jeu de données les reproduit.
+- `cour-supreme-de-justice/`, `cour-constitutionnelle/` : arrêts que Leganet (leganet.be, site associatif de l'ASBL PPDS) transcrit dans sa rubrique « Jurisprudence », marqués `Source-status: secondary copy (Leganet ...)`.
 
 Source : le jeu de données « OHADA CCJA Court Decisions Corpus » (Maathis-com, Hugging Face, CC-BY-4.0), compilé à
 partir des arrêts publiés par la CCJA et de la base OHADATA (ohada.com). Copie secondaire : seul le texte de la décision
