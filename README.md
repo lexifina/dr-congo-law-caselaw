@@ -1,4 +1,4 @@
-# RD Congo : décisions de justice (privé)
+# RD Congo : décisions de justice
 
 Décisions de justice relatives à la République démocratique du Congo, une par fichier :
 `<juridiction>/<année>/<date>-<numéro>.md`. Un commit par décision, daté à midi (Africa/Kinshasa) du jour de la
